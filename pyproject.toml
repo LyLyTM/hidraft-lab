@@ -1,0 +1,5 @@
+[project]
+name = "hidraft-lab"
+version = "0.1.0"
+description = "Simulation of HiDraft: hierarchical drafter KV for long-context speculative decoding (arXiv:2612.14420)"
+requires-python = ">=3.9"
